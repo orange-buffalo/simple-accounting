@@ -1,5 +1,5 @@
 [versions]
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 rerunnerJupiter = "2.1.6"
 dsgCodegen = "8.8.0"
 # 0.18.0 brings in JGit 7.x, which supports linked worktrees.
